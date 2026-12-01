@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 35,
   "subjects": [
     {
       "id": "system-design",
@@ -77,6 +77,13 @@
       "description": "Google Antigravity /swarm mode: coordinator-worker architecture, shared message boards, workspace isolation, adversarial verification, and observability.",
       "version": 1,
       "path": "content/antigravity-swarm/subject.json"
+    },
+    {
+      "id": "ai-msdos-reverse-engineering",
+      "title": "AI-Driven MS-DOS Reverse Engineering",
+      "description": "Autonomous reverse engineering of MS-DOS games on Linux with Google Antigravity: x86 binary analysis, challenges, automation pipelines, limitations, and best practices.",
+      "version": 3,
+      "path": "content/ai-msdos-reverse-engineering/subject.json"
     }
   ]
 }

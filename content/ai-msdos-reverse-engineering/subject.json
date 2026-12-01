@@ -1,0 +1,275 @@
+{
+  "id": "ai-msdos-reverse-engineering",
+  "title": "AI-Driven MS-DOS Reverse Engineering",
+  "version": 3,
+  "assets": [],
+  "path": [
+    {
+      "id": "msdos-re-foundations",
+      "title": "Foundations & The MS-DOS RE Challenge",
+      "description": "Why AI transforms DOS reverse engineering, 16-bit real-mode binary obstacles, the Linux toolchain, and Google Antigravity setup.",
+      "icon": "memory",
+      "topics": [
+        {
+          "id": "dos-re-01",
+          "title": "Why AI Changes MS-DOS Reverse Engineering",
+          "file": "learn/01-why-ai-msdos-re.md",
+          "relatedQuizId": "quiz-msdos-re-foundations",
+          "relatedExtraIds": [
+            "extra-dos-memory-map"
+          ]
+        },
+        {
+          "id": "dos-re-02",
+          "title": "MS-DOS Architecture & Real-Mode Challenges",
+          "file": "learn/02-msdos-architecture-challenges.md",
+          "relatedQuizId": "quiz-msdos-re-foundations",
+          "relatedExtraIds": [
+            "extra-dos-memory-map"
+          ]
+        },
+        {
+          "id": "dos-re-03",
+          "title": "The Linux Reverse Engineering Toolchain",
+          "file": "learn/03-linux-toolchain-for-dos.md",
+          "relatedQuizId": "quiz-msdos-re-foundations"
+        },
+        {
+          "id": "dos-re-04",
+          "title": "Setting Up Google Antigravity on Linux for RE",
+          "file": "learn/04-google-antigravity-setup.md",
+          "relatedQuizId": "quiz-msdos-re-foundations"
+        },
+        {
+          "id": "dos-re-16",
+          "title": "DOS Extenders & 32-Bit Protected Mode (DOS/4GW)",
+          "file": "learn/16-dos-extenders-and-protected-mode.md",
+          "relatedQuizId": "quiz-msdos-re-foundations"
+        },
+        {
+          "id": "dos-re-17",
+          "title": "Compiler Fingerprints & 16-Bit Calling Conventions",
+          "file": "learn/17-compiler-fingerprints-and-calling-conventions.md",
+          "relatedQuizId": "quiz-msdos-re-foundations"
+        },
+        {
+          "id": "dos-re-18",
+          "title": "Hardware I/O Ports, VGA Modes & Interrupt Vectors",
+          "file": "learn/18-hardware-io-ports-vga-adlib-irq.md",
+          "relatedQuizId": "quiz-msdos-re-foundations"
+        },
+        {
+          "id": "dos-re-19",
+          "title": "Packers, Disk Overlays & Copy-Protection Traps",
+          "file": "learn/19-binary-packing-overlays-and-anti-debug.md",
+          "relatedQuizId": "quiz-msdos-re-foundations"
+        }
+      ]
+    },
+    {
+      "id": "re-automation-pipeline",
+      "title": "Automating Static, Asset & Runtime Analysis",
+      "description": "Building scripted Linux pipelines for binary triage, headless disassembly, asset extraction, and deterministic DOSBox-X memory tracing.",
+      "icon": "precision_manufacturing",
+      "topics": [
+        {
+          "id": "dos-re-05",
+          "title": "Phase 1: Source Inventory & Binary Triage",
+          "file": "learn/05-source-inventory-and-binary-triage.md",
+          "relatedQuizId": "quiz-re-automation-pipeline"
+        },
+        {
+          "id": "dos-re-06",
+          "title": "Phase 2: Automated Static Disassembly & Call Graphs",
+          "file": "learn/06-automated-static-disassembly.md",
+          "relatedQuizId": "quiz-re-automation-pipeline",
+          "relatedExtraIds": [
+            "extra-from-hex-to-clean-room"
+          ]
+        },
+        {
+          "id": "dos-re-07",
+          "title": "Phase 3: Asset Extraction & Proprietary Formats",
+          "file": "learn/07-asset-extraction-and-formats.md",
+          "relatedQuizId": "quiz-re-automation-pipeline"
+        },
+        {
+          "id": "dos-re-08",
+          "title": "Phase 4: Headless Runtime Observation & Memory Tracing",
+          "file": "learn/08-headless-runtime-observation.md",
+          "relatedQuizId": "quiz-re-automation-pipeline",
+          "relatedExtraIds": [
+            "extra-dosbox-x-headless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autonomous-execution",
+      "title": "Autonomous Execution with Google Antigravity",
+      "description": "Orchestrating end-to-end reverse engineering autonomously using /swarm, workflows, evidence registries, /goal loops, and clean-room verification.",
+      "icon": "smart_toy",
+      "topics": [
+        {
+          "id": "dos-re-09",
+          "title": "Multi-Agent RE: Subagents, Workflows & /swarm",
+          "file": "learn/09-multi-agent-re-architecture.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-10",
+          "title": "Evidence Management & Structured Finding Records",
+          "file": "learn/10-evidence-management-and-traceability.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-11",
+          "title": "Long-Running Autonomous Loops & /goal Execution",
+          "file": "learn/11-autonomous-loop-and-scheduling.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-12",
+          "title": "Clean-Room Governance & Independent Verification",
+          "file": "learn/12-clean-room-and-independent-verification.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-20",
+          "title": "Swarm Board Coordination & Workspace Isolation for RE",
+          "file": "learn/20-swarm-board-coordination-for-re.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-21",
+          "title": "Cross-System Synthesis: Linking Code, Assets & State",
+          "file": "learn/21-cross-system-synthesis-and-coupling.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-22",
+          "title": "Adversarial Challenge Audits & Contradiction Resolution",
+          "file": "learn/22-adversarial-challenge-audits.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        },
+        {
+          "id": "dos-re-23",
+          "title": "Specification Consolidation & Clean-Room Handoff",
+          "file": "learn/23-specification-consolidation-and-handoff.md",
+          "relatedQuizId": "quiz-autonomous-execution"
+        }
+      ]
+    },
+    {
+      "id": "limitations-and-best-practices",
+      "title": "Limitations, Pitfalls & Best Practices",
+      "description": "Hard technical limits of LLMs in binary analysis, anti-patterns to avoid, and an end-to-end autonomous RE playbook.",
+      "icon": "verified_user",
+      "topics": [
+        {
+          "id": "dos-re-13",
+          "title": "Hard Limitations of AI in Binary Reverse Engineering",
+          "file": "learn/13-ai-limitations-in-binary-re.md",
+          "relatedQuizId": "quiz-limitations-best-practices"
+        },
+        {
+          "id": "dos-re-14",
+          "title": "Best Practices & Anti-Patterns for Autonomous RE",
+          "file": "learn/14-best-practices-and-anti-patterns.md",
+          "relatedQuizId": "quiz-limitations-best-practices"
+        },
+        {
+          "id": "dos-re-15",
+          "title": "End-to-End Playbook: Autonomous DOS Game Spec",
+          "file": "learn/15-end-to-end-case-study.md",
+          "relatedQuizId": "quiz-limitations-best-practices"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "extra-dos-memory-map",
+      "title": "Inside the 1MB Real-Mode Memory Map & Segment:Offset Traps",
+      "summary": "Why two completely different segment:offset pairs can point to the exact same physical byte—and how that breaks naive AI static analysis.",
+      "type": "CURIOSITY",
+      "tags": [
+        "x86",
+        "Real-Mode",
+        "Addressing"
+      ],
+      "tier": "FREE",
+      "unlockAfterPathId": null,
+      "externalUrl": null,
+      "file": "extra/dos-memory-map-curiosity.md"
+    },
+    {
+      "id": "extra-dosbox-x-headless",
+      "title": "Scripted DOSBox-X Memory Dumping on Linux",
+      "summary": "A practical recipe for running DOSBox-X under Xvfb, automating keystrokes, and extracting deterministic RAM snapshots for AI agents.",
+      "type": "USE_CASE",
+      "tags": [
+        "DOSBox-X",
+        "Linux",
+        "Automation"
+      ],
+      "tier": "CORE",
+      "unlockAfterPathId": "msdos-re-foundations",
+      "externalUrl": null,
+      "file": "extra/dosbox-x-headless-use-case.md"
+    },
+    {
+      "id": "extra-from-hex-to-clean-room",
+      "title": "From Manual Hex Editors to Autonomous Clean-Room Specs",
+      "summary": "How reverse engineering evolved from 1990s SoftICE sessions to multi-agent AI pipelines that produce auditable technical specifications.",
+      "type": "HISTORY",
+      "tags": [
+        "History",
+        "Clean-Room",
+        "Methodology"
+      ],
+      "tier": "CORE",
+      "unlockAfterPathId": "re-automation-pipeline",
+      "externalUrl": null,
+      "file": "extra/from-hex-to-clean-room-history.md"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-msdos-re-foundations",
+      "title": "MS-DOS Architecture & Linux AI Setup",
+      "relatedPathId": "msdos-re-foundations",
+      "questionCount": 8,
+      "timeLimitMinutes": 9,
+      "passPercentage": 75,
+      "file": "quiz/01-msdos-re-foundations-quiz.md"
+    },
+    {
+      "id": "quiz-re-automation-pipeline",
+      "title": "Automating Static, Asset & Runtime Analysis",
+      "relatedPathId": "re-automation-pipeline",
+      "questionCount": 5,
+      "timeLimitMinutes": 6,
+      "passPercentage": 75,
+      "file": "quiz/02-re-automation-pipeline-quiz.md"
+    },
+    {
+      "id": "quiz-autonomous-execution",
+      "title": "Autonomous Multi-Agent RE Execution",
+      "relatedPathId": "autonomous-execution",
+      "questionCount": 8,
+      "timeLimitMinutes": 9,
+      "passPercentage": 75,
+      "file": "quiz/03-autonomous-execution-quiz.md"
+    },
+    {
+      "id": "quiz-limitations-best-practices",
+      "title": "AI Limitations & RE Best Practices",
+      "relatedPathId": "limitations-and-best-practices",
+      "questionCount": 5,
+      "timeLimitMinutes": 6,
+      "passPercentage": 75,
+      "file": "quiz/04-limitations-best-practices-quiz.md"
+    }
+  ]
+}
