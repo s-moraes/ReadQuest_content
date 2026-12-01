@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "subjects": [
     {
       "id": "system-design",
@@ -70,6 +70,13 @@
       "description": "Classic Gang of Four (GoF) design patterns: Creational, Structural, and Behavioral categories, trade-offs, and practical object-oriented architecture.",
       "version": 13,
       "path": "content/design-patterns/subject.json"
+    },
+    {
+      "id": "antigravity-swarm",
+      "title": "Antigravity Swarm: Multi-Agent Orchestration",
+      "description": "Google Antigravity /swarm mode: coordinator-worker architecture, shared message boards, workspace isolation, adversarial verification, and observability.",
+      "version": 1,
+      "path": "content/antigravity-swarm/subject.json"
     }
   ]
 }

@@ -1,0 +1,272 @@
+{
+  "id": "antigravity-swarm",
+  "title": "Antigravity Swarm: Multi-Agent Orchestration",
+  "version": 1,
+  "assets": [],
+  "path": [
+    {
+      "id": "swarm-foundations",
+      "title": "Swarm Architecture & Core Roles",
+      "description": "How /swarm transforms a single prompt into a coordinated team of Coordinator, Workers, Verifiers, and @monitor on a shared message board.",
+      "icon": "hub",
+      "topics": [
+        {
+          "id": "swarm-01",
+          "title": "From Single Agent to /swarm: Why Swarms Exist",
+          "file": "learn/01-from-single-agent-to-swarm.md",
+          "relatedQuizId": "quiz-swarm-foundations",
+          "relatedExtraIds": [
+            "extra-swarm-vs-subagents"
+          ]
+        },
+        {
+          "id": "swarm-02",
+          "title": "The Coordinator, Workers, Verifiers & @monitor",
+          "file": "learn/02-coordinator-workers-verifiers-monitor.md",
+          "relatedQuizId": "quiz-swarm-foundations"
+        },
+        {
+          "id": "swarm-03",
+          "title": "The Shared Message Board & @mention Coordination",
+          "file": "learn/03-shared-board-and-mentions.md",
+          "relatedQuizId": "quiz-swarm-foundations"
+        },
+        {
+          "id": "swarm-04-arch",
+          "title": "Recursive Delegation: Helper Workers & Hierarchy",
+          "file": "learn/09-helper-workers-and-hierarchy.md",
+          "relatedQuizId": "quiz-swarm-foundations"
+        },
+        {
+          "id": "swarm-05-arch",
+          "title": "Swarm Topologies & Coordination Anti-Patterns",
+          "file": "learn/10-swarm-topologies-and-anti-patterns.md",
+          "relatedQuizId": "quiz-swarm-foundations"
+        },
+        {
+          "id": "swarm-06-arch",
+          "title": "Board Context, Message Persistence & Routing",
+          "file": "learn/22-board-context-and-message-routing.md",
+          "relatedQuizId": "quiz-swarm-foundations"
+        },
+        {
+          "id": "swarm-07-arch",
+          "title": "Designing Swarm Boundaries & Interface Contracts",
+          "file": "learn/23-swarm-contracts-and-boundary-design.md",
+          "relatedQuizId": "quiz-swarm-foundations"
+        }
+      ]
+    },
+    {
+      "id": "swarm-execution",
+      "title": "Workspace Isolation, Sharding & Lifecycle",
+      "description": "Preventing file collisions with inherit, share, and branch workspaces, sharding work across homogeneous workers, and managing worker states.",
+      "icon": "account_tree",
+      "topics": [
+        {
+          "id": "swarm-04",
+          "title": "Workspace Modes: inherit, share & branch",
+          "file": "learn/04-workspace-isolation-modes.md",
+          "relatedQuizId": "quiz-swarm-execution",
+          "relatedExtraIds": [
+            "extra-parallel-migration-use-case"
+          ]
+        },
+        {
+          "id": "swarm-05",
+          "title": "Spawning, Sharding (n / tasks) & Forking Context",
+          "file": "learn/05-spawning-sharding-and-forking.md",
+          "relatedQuizId": "quiz-swarm-execution"
+        },
+        {
+          "id": "swarm-06",
+          "title": "Worker States, Model Switching & Clean Teardown",
+          "file": "learn/06-worker-lifecycle-and-teardown.md",
+          "relatedQuizId": "quiz-swarm-execution"
+        },
+        {
+          "id": "swarm-07-exec",
+          "title": "Landing & Merging Worktree Changes Safely",
+          "file": "learn/11-landing-and-merging-worktree-changes.md",
+          "relatedQuizId": "quiz-swarm-execution"
+        },
+        {
+          "id": "swarm-08-exec",
+          "title": "Model Selection & Cost Tiering Across the Swarm",
+          "file": "learn/12-model-selection-and-cost-tiering.md",
+          "relatedQuizId": "quiz-swarm-execution"
+        }
+      ]
+    },
+    {
+      "id": "swarm-observability",
+      "title": "Observability, Verification & Operator Craft",
+      "description": "Monitoring live swarms in the App UI and CLI /swarm board, writing crisp briefs, and enforcing adversarial verification.",
+      "icon": "visibility",
+      "topics": [
+        {
+          "id": "swarm-07",
+          "title": "The Swarm UI, /swarm board & Overview Pane",
+          "file": "learn/07-swarm-ui-and-board-observability.md",
+          "relatedQuizId": "quiz-swarm-observability",
+          "relatedExtraIds": [
+            "extra-stall-recovery-curiosity"
+          ]
+        },
+        {
+          "id": "swarm-08",
+          "title": "Adversarial Verification & Writing Effective Briefs",
+          "file": "learn/08-adversarial-verification-and-briefs.md",
+          "relatedQuizId": "quiz-swarm-observability"
+        },
+        {
+          "id": "swarm-09-obs",
+          "title": "Human-in-the-Loop Steering & Live Interventions",
+          "file": "learn/13-human-in-the-loop-steering-and-interventions.md",
+          "relatedQuizId": "quiz-swarm-observability"
+        },
+        {
+          "id": "swarm-10-obs",
+          "title": "Debugging Stalls, Deadlocks & Board Forensics",
+          "file": "learn/14-debugging-stalls-and-board-forensics.md",
+          "relatedQuizId": "quiz-swarm-observability"
+        },
+        {
+          "id": "swarm-11-obs",
+          "title": "End-to-End Swarm Operator Checklist",
+          "file": "learn/15-end-to-end-swarm-operator-checklist.md",
+          "relatedQuizId": "quiz-swarm-observability"
+        }
+      ]
+    },
+    {
+      "id": "swarm-use-cases",
+      "title": "Real-World Swarm Use Cases & Playbooks",
+      "description": "Concrete engineering scenarios: why common solutions fail, why /swarm fits, and step-by-step execution playbooks.",
+      "icon": "rocket_launch",
+      "topics": [
+        {
+          "id": "swarm-12-uc",
+          "title": "Use Case 1: Full-Stack Feature Delivery (API + UI + E2E)",
+          "file": "learn/16-use-case-fullstack-feature-delivery.md",
+          "relatedQuizId": "quiz-swarm-use-cases"
+        },
+        {
+          "id": "swarm-13-uc",
+          "title": "Use Case 2: Monorepo-Wide Breaking Library Upgrade",
+          "file": "learn/17-use-case-monorepo-breaking-upgrade.md",
+          "relatedQuizId": "quiz-swarm-use-cases"
+        },
+        {
+          "id": "swarm-14-uc",
+          "title": "Use Case 3: Multi-Hypothesis Production Incident Triage",
+          "file": "learn/18-use-case-production-incident-triage.md",
+          "relatedQuizId": "quiz-swarm-use-cases"
+        },
+        {
+          "id": "swarm-15-uc",
+          "title": "Use Case 4: Cross-Repo Security & Compliance Remediation",
+          "file": "learn/19-use-case-security-and-compliance-audit.md",
+          "relatedQuizId": "quiz-swarm-use-cases"
+        },
+        {
+          "id": "swarm-16-uc",
+          "title": "Use Case 5: Legacy Module Test-Coverage Blitz",
+          "file": "learn/20-use-case-legacy-test-coverage-blitz.md",
+          "relatedQuizId": "quiz-swarm-use-cases"
+        },
+        {
+          "id": "swarm-17-uc",
+          "title": "Use Case 6: Large PR Review & Multi-Track CI Fix",
+          "file": "learn/21-use-case-pr-review-and-ci-fix-swarm.md",
+          "relatedQuizId": "quiz-swarm-use-cases"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "extra-swarm-vs-subagents",
+      "title": "Choosing Between /swarm, Subagents & Workflows",
+      "summary": "A practical decision matrix for picking the right multi-agent primitive in Google Antigravity.",
+      "type": "USE_CASE",
+      "tags": [
+        "Architecture",
+        "Subagents",
+        "Swarm"
+      ],
+      "tier": "FREE",
+      "unlockAfterPathId": null,
+      "externalUrl": null,
+      "file": "extra/swarm-vs-subagents.md"
+    },
+    {
+      "id": "extra-parallel-migration-use-case",
+      "title": "Parallel Repo Migration with Sharded Workers",
+      "summary": "How to split a multi-module codebase upgrade across sharded workers in share workspaces with a verifier gate.",
+      "type": "USE_CASE",
+      "tags": [
+        "Worktrees",
+        "Sharding",
+        "Migration"
+      ],
+      "tier": "CORE",
+      "unlockAfterPathId": "swarm-foundations",
+      "externalUrl": null,
+      "file": "extra/parallel-migration-use-case.md"
+    },
+    {
+      "id": "extra-stall-recovery-curiosity",
+      "title": "Zero-Cost Waiting & How @monitor Unsticks Deadlocks",
+      "summary": "Inside Antigravity Swarm's event-driven sleep state and how the background monitor detects silent stalls.",
+      "type": "CURIOSITY",
+      "tags": [
+        "Monitor",
+        "Lifecycle",
+        "Zero-Cost"
+      ],
+      "tier": "CORE",
+      "unlockAfterPathId": "swarm-execution",
+      "externalUrl": null,
+      "file": "extra/stall-recovery-curiosity.md"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-swarm-foundations",
+      "title": "Swarm Architecture & Shared Board",
+      "relatedPathId": "swarm-foundations",
+      "questionCount": 8,
+      "timeLimitMinutes": 9,
+      "passPercentage": 75,
+      "file": "quiz/01-swarm-foundations-quiz.md"
+    },
+    {
+      "id": "quiz-swarm-execution",
+      "title": "Workspaces, Sharding & Lifecycle",
+      "relatedPathId": "swarm-execution",
+      "questionCount": 6,
+      "timeLimitMinutes": 7,
+      "passPercentage": 75,
+      "file": "quiz/02-swarm-execution-quiz.md"
+    },
+    {
+      "id": "quiz-swarm-observability",
+      "title": "Observability & Verification Craft",
+      "relatedPathId": "swarm-observability",
+      "questionCount": 6,
+      "timeLimitMinutes": 7,
+      "passPercentage": 75,
+      "file": "quiz/03-swarm-observability-quiz.md"
+    },
+    {
+      "id": "quiz-swarm-use-cases",
+      "title": "Real-World Swarm Use Cases",
+      "relatedPathId": "swarm-use-cases",
+      "questionCount": 6,
+      "timeLimitMinutes": 7,
+      "passPercentage": 75,
+      "file": "quiz/04-swarm-use-cases-quiz.md"
+    }
+  ]
+}
