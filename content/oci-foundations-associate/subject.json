@@ -1,0 +1,233 @@
+{
+  "id": "oci-foundations-associate",
+  "title": "Become an OCI Foundations Associate",
+  "version": 1,
+  "assets": [],
+  "path": [
+    {
+      "id": "cloud-fundamentals",
+      "title": "Cloud Computing & OCI Fundamentals",
+      "description": "IaaS/PaaS/SaaS service models, deployment models, OCI global architecture, and the Always Free tier.",
+      "icon": "cloud",
+      "topics": [
+        {
+          "id": "topic-oci-1",
+          "title": "What Is Cloud Computing?",
+          "file": "learn/01-what-is-cloud-computing.md"
+        },
+        {
+          "id": "topic-oci-2",
+          "title": "OCI Global Architecture: Regions, ADs, and Fault Domains",
+          "file": "learn/02-oci-global-architecture.md"
+        },
+        {
+          "id": "topic-oci-3",
+          "title": "Getting Started with OCI: Console, CLI, SDKs, and Free Tier",
+          "file": "learn/03-getting-started-with-oci.md",
+          "relatedQuizId": "quiz-cloud-fundamentals",
+          "relatedExtraIds": ["always-free-tier-explained", "oracles-cloud-pivot"]
+        }
+      ]
+    },
+    {
+      "id": "compute-and-storage",
+      "title": "Core Compute & Storage Services",
+      "description": "VM, Bare Metal, and autoscaling compute options, Block/Object/File storage, containers, and serverless functions.",
+      "icon": "dns",
+      "topics": [
+        {
+          "id": "topic-oci-4",
+          "title": "Compute Services: VMs, Bare Metal, Autoscaling, and Containers",
+          "file": "learn/04-compute-services.md",
+          "relatedExtraIds": ["oci-migration-walkthrough"]
+        },
+        {
+          "id": "topic-oci-5",
+          "title": "Storage Services: Block, Object, and File Storage",
+          "file": "learn/05-storage-services.md"
+        },
+        {
+          "id": "topic-oci-6",
+          "title": "Containers and Functions: OKE and OCI Functions",
+          "file": "learn/06-containers-and-functions.md",
+          "relatedQuizId": "quiz-compute-storage"
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "title": "Networking in OCI",
+      "description": "Virtual Cloud Networks, subnets, route tables, gateways, and load balancing.",
+      "icon": "lan",
+      "topics": [
+        {
+          "id": "topic-oci-7",
+          "title": "Virtual Cloud Networks, Subnets, and Route Tables",
+          "file": "learn/07-vcn-and-subnets.md"
+        },
+        {
+          "id": "topic-oci-8",
+          "title": "Gateways: Internet, NAT, Service, and Dynamic Routing",
+          "file": "learn/08-gateways.md"
+        },
+        {
+          "id": "topic-oci-9",
+          "title": "Load Balancing and Traffic Management",
+          "file": "learn/09-load-balancing.md",
+          "relatedQuizId": "quiz-networking"
+        }
+      ]
+    },
+    {
+      "id": "database-services",
+      "title": "Database & Data Services",
+      "description": "Autonomous Database workload types and infrastructure options, plus Base Database, Exadata, and MySQL HeatWave.",
+      "icon": "storage",
+      "topics": [
+        {
+          "id": "topic-oci-10",
+          "title": "Autonomous Database: Shared, Dedicated, and Workload Types",
+          "file": "learn/10-autonomous-database.md"
+        },
+        {
+          "id": "topic-oci-11",
+          "title": "Database Services Overview: DB Systems, Exadata, and MySQL HeatWave",
+          "file": "learn/11-database-services-overview.md",
+          "relatedQuizId": "quiz-database"
+        }
+      ]
+    },
+    {
+      "id": "security-governance-cost",
+      "title": "Security, Governance & Cost Management",
+      "description": "IAM users/groups/policies/compartments, Security Zones, Cloud Guard, Vault, pricing models, and cost management tools.",
+      "icon": "security",
+      "topics": [
+        {
+          "id": "topic-oci-12",
+          "title": "Identity and Access Management: Users, Groups, Policies, Compartments",
+          "file": "learn/12-identity-and-access-management.md"
+        },
+        {
+          "id": "topic-oci-13",
+          "title": "Security Services: Security Zones, Cloud Guard, and Vault",
+          "file": "learn/13-security-services.md",
+          "relatedQuizId": "quiz-security-governance"
+        },
+        {
+          "id": "topic-oci-14",
+          "title": "Pricing Models, Cost Management, and Billing",
+          "file": "learn/14-pricing-and-cost-management.md",
+          "relatedExtraIds": ["exam-day-playbook", "oci-official-exam-page"]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "oci-migration-walkthrough",
+      "title": "Migrating a Three-Tier App to OCI",
+      "summary": "A lift-and-shift scenario that walks through networking, compute, storage, database, and IAM choices end to end.",
+      "type": "USE_CASE",
+      "tags": ["Migration", "Architecture", "VCN"],
+      "tier": "FREE",
+      "unlockAfterPathId": null,
+      "externalUrl": null,
+      "file": "extra/oci-migration-walkthrough.md"
+    },
+    {
+      "id": "always-free-tier-explained",
+      "title": "Always Free Tier: What's Really Free",
+      "summary": "Why Oracle built a permanent free tier, what's actually included, and the size-vs-time trade-off to watch for.",
+      "type": "CURIOSITY",
+      "tags": ["Pricing", "Always Free"],
+      "tier": "FREE",
+      "unlockAfterPathId": null,
+      "externalUrl": null,
+      "file": "extra/always-free-tier-explained.md"
+    },
+    {
+      "id": "oracles-cloud-pivot",
+      "title": "Oracle's Cloud Pivot: From Gen 1 to Gen 2 Cloud",
+      "summary": "How Oracle rebuilt its cloud from scratch to create OCI's Gen 2 architecture and security model.",
+      "type": "HISTORY",
+      "tags": ["History", "Architecture"],
+      "tier": "FREE",
+      "unlockAfterPathId": null,
+      "externalUrl": null,
+      "file": "extra/oracles-cloud-pivot.md"
+    },
+    {
+      "id": "exam-day-playbook",
+      "title": "Exam Day Playbook: Tips and Question Patterns",
+      "summary": "Pacing strategy and the recurring question patterns that trip up well-prepared Foundations candidates.",
+      "type": "USE_CASE",
+      "tags": ["Exam Prep", "Strategy"],
+      "tier": "CORE",
+      "unlockAfterPathId": "security-governance-cost",
+      "externalUrl": null,
+      "file": "extra/exam-day-playbook.md"
+    },
+    {
+      "id": "oci-official-exam-page",
+      "title": "Official OCI Foundations Associate Exam Page",
+      "summary": "Oracle University's official certification page with exam objectives, registration, and policy updates.",
+      "type": "EXTERNAL_LINK",
+      "tags": ["Oracle", "Certification"],
+      "tier": "FREE",
+      "unlockAfterPathId": null,
+      "externalUrl": "https://education.oracle.com/oracle-cloud-infrastructure-foundations-associate/pexam_1Z0-1085-24",
+      "file": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-cloud-fundamentals",
+      "title": "Cloud Computing & OCI Fundamentals",
+      "questionCount": 4,
+      "timeLimitMinutes": 5,
+      "passPercentage": 70,
+      "file": "quiz/cloud-fundamentals-quiz.md"
+    },
+    {
+      "id": "quiz-compute-storage",
+      "title": "Core Compute & Storage Services",
+      "questionCount": 4,
+      "timeLimitMinutes": 5,
+      "passPercentage": 70,
+      "file": "quiz/compute-storage-quiz.md"
+    },
+    {
+      "id": "quiz-networking",
+      "title": "Networking in OCI",
+      "questionCount": 4,
+      "timeLimitMinutes": 5,
+      "passPercentage": 70,
+      "file": "quiz/networking-quiz.md"
+    },
+    {
+      "id": "quiz-database",
+      "title": "Database & Data Services",
+      "questionCount": 3,
+      "timeLimitMinutes": 4,
+      "passPercentage": 70,
+      "file": "quiz/database-quiz.md"
+    },
+    {
+      "id": "quiz-security-governance",
+      "title": "Security, Governance & Cost Management",
+      "questionCount": 4,
+      "timeLimitMinutes": 5,
+      "passPercentage": 70,
+      "file": "quiz/security-governance-quiz.md"
+    },
+    {
+      "id": "quiz-practice-exam-2026",
+      "title": "OCI Foundations Associate — 2026 Full Practice Exam",
+      "questionCount": 30,
+      "timeLimitMinutes": 60,
+      "passPercentage": 65,
+      "file": "quiz/practice-exam-2026.md"
+    }
+  ]
+}

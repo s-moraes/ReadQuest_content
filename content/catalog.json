@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "subjects": [
     {
       "id": "system-design",
@@ -84,6 +84,13 @@
       "description": "Autonomous reverse engineering of MS-DOS games on Linux with Google Antigravity: x86 binary analysis, challenges, automation pipelines, limitations, and best practices.",
       "version": 3,
       "path": "content/ai-msdos-reverse-engineering/subject.json"
+    },
+    {
+      "id": "oci-foundations-associate",
+      "title": "Become an OCI Foundations Associate",
+      "description": "Cloud computing fundamentals, OCI core services, networking, security, and pricing for the Oracle Cloud Infrastructure Foundations Associate certification, with a full 2026 practice exam.",
+      "version": 1,
+      "path": "content/oci-foundations-associate/subject.json"
     }
   ]
 }
